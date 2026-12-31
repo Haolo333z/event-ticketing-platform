@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": { "test": "node verify.mjs", "test:live": "node verify-live.mjs" },
   "devDependencies": {
-    "@apidevtools/swagger-parser": "13.1.0",
+    "@apidevtools/swagger-parser": "13.1.1",
     "ajv": "8.20.0",
     "ajv-formats": "3.0.1"
   }
